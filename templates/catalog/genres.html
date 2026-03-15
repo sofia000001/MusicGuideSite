@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head><title>Жанры</title></head>
+<body>
+    <h1>Жанры музыки</h1>
+    <ul>
+    {% for genre in genres %}
+        <li><a href="/genres/{{ genre }}/">{{ genre|title }}</a></li>
+    {% endfor %}
+    </ul>
+</body>
+</html>

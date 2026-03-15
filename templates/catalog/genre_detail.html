@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ genre }}</title></head>
+<body>
+    <h1>Жанр: {{ genre|title }}</h1>
+    {% if sort %}<p>Сортировка: {{ sort }}</p>{% endif %}
+    <ul>
+    {% for album in albums %}
+        <li><a href="/genres/{{ genre }}/{{ album.id }}/">{{ album.title }} ({{ album.year }})</a></li>
+    {% endfor %}
+    </ul>
+</body>
+</html>
