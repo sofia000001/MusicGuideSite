@@ -1,0 +1,32 @@
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# База данных
+*.sqlite3
+*.db
+
+# Файлы PyCharm
+.idea/
+*.iml
+
+# Python кэш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyc
+*.pyo
+__pycache__/
+
+# Django миграции (обычно не включают в репозиторий)
+catalog/migrations/
+pages/migrations/
+!catalog/migrations/__init__.py
+!pages/migrations/__init__.py
+
+# Другие
+.DS_Store
+*.log
+main.py  # если у вас есть этот файл
